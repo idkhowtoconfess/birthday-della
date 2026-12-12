@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>A Little Archive for Della</title>
+  <meta name="description" content="A little archive for Della Fahrika Adha. Twenty, and everything ahead.">
+  <meta name="theme-color" content="#24372F">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2324372F'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='34' text-anchor='middle' fill='%23B69A69'%3ED%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="is-locked">
+
+<!-- Spider-Man easter egg icon + reusable symbols -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="icon-spider" viewBox="0 0 24 24">
+    <g fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <ellipse cx="12" cy="14" rx="3.2" ry="4.4" stroke="none"/>
+      <circle cx="12" cy="8.6" r="2" stroke="none"/>
+      <g fill="none" stroke-width="1.1">
+        <path d="M9 11 L4 7 L2 9"/><path d="M9 13 L3.5 13 L2 16"/><path d="M9.4 15.5 L5 19 L4 22"/><path d="M10 17.5 L8 21.5 L8.5 23"/>
+        <path d="M15 11 L20 7 L22 9"/><path d="M15 13 L20.5 13 L22 16"/><path d="M14.6 15.5 L19 19 L20 22"/><path d="M14 17.5 L16 21.5 L15.5 23"/>
+      </g>
+    </g>
+  </symbol>
+</svg>
+
+<!-- =====================================================
+     COVER: ENVELOPE
+     ===================================================== -->
+<section id="cover" class="cover" aria-labelledby="coverTitle">
+  <span class="web web--tr" aria-hidden="true"></span>
+  <div class="cover__inner">
+    <p class="cover__kicker">A Little Birthday Archive</p>
+
+    <div class="envelope" id="envelope" aria-hidden="true">
+      <div class="envelope__body"></div>
+      <div class="envelope__letter">
+        <span></span><span></span><span></span><span class="short"></span>
+      </div>
+      <div class="envelope__flap"></div>
+      <div class="envelope__front">
+        <p class="envelope__to"><small>To</small>Della Fahrika Adha Halana Nugroho Gibadesata Sanjay Putri Aleta Hakim Siregar</p>
+      </div>
+      <div class="envelope__seal">D</div>
+    </div>
+
+    <h1 id="coverTitle" class="cover__title">To Della Fahrika Adha</h1>
+    <p class="cover__tagline">Twenty, and everything ahead.</p>
+    <p class="cover__sub">Untuk seseorang yang sudah menjadi bagian dari beberapa cerita terbaik dalam hidupku.</p>
+
+    <button type="button" class="btn btn--gold" id="openLetter">Buka suratmu</button>
+  </div>
+</section>
+
+<!-- =====================================================
+     NAVIGATION (progress + prev/next)
+     ===================================================== -->
+<nav class="topnav" id="topnav" aria-label="Navigasi bab">
+  <button type="button" class="topnav__btn" data-nav="prev" aria-label="Bab sebelumnya">&larr;</button>
+  <span class="topnav__label" id="navLabel">Open your letter</span>
+  <button type="button" class="topnav__btn" data-nav="next" aria-label="Bab berikutnya">&rarr;</button>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+</nav>
+
+<main id="story">
+
+  <!-- =====================================================
+       INTRODUCTION
+       ===================================================== -->
+  <section id="intro" class="chapter chapter--intro" data-label="Open your letter">
+    <span class="web web--tr" aria-hidden="true"></span>
+    <div class="chapter__inner chapter__inner--narrow">
+      <article class="letter-sheet reveal">
+        <p class="eyebrow">A Little Birthday Archive</p>
+        <div class="prose prose--letter">
+          <p><span class="dropcap">H</span>ai, Far!</p>
+          <p>Sebelumnya, maaf ya ucapan ulang tahunnya telat. Harusnya ini sudah kau terima kemarin, tapi aku masih newbie perlu banyak waktu buat nyiapin something special buat you.</p>
+          <p>Anyway, <strong>HAPPY 20TH BIRTHDAY!</strong></p>
+          <p>Dua puluh tahun, jir. Udah makin dewasa katanya, walaupun semoga nggak kehilangan sisi random dan segala tingkah yang selama ini kita kenal.</p>
+          <p>Aku buat halaman kecil ini untuk ngumpulin beberapa potongan cerita tentang dirimu, tentang kita, dan orang-orang yang pernah menjadi bagian dari perjalanan kita.</p>
+          <p>Jadi, selamat menikmati little archive ini. <em>It's all for you!</em></p>
+        </div>
+        <button type="button" class="btn btn--forest" data-goto="ch1">Let's turn the page &rarr;</button>
+      </article>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       CHAPTER 01
+       ===================================================== -->
+  <section id="ch1" class="chapter chapter--girl" data-label="01 · The Girl I've Known">
+    <span class="web web--tr" aria-hidden="true"></span>
+    <div class="chapter__inner">
+      <header class="chapter__head reveal">
+        <p class="page-no">01 / 05</p>
+        <h2>The Girl I've Known</h2>
+        <p class="sub">Tentang dirimu, yang aku kenal.</p>
+      </header>
+
+      <div class="split">
+        <figure class="print print--tilt-l reveal">
+          <span class="tape tape--l" aria-hidden="true"></span>
+          <span class="tape tape--r" aria-hidden="true"></span>
+          <button type="button" class="zoom-btn" aria-label="Perbesar foto">
+            <img src="assets/della-classroom.jpg" width="900" height="1200" loading="lazy"
+                 alt="Della membaca buku di kelas, mengenakan hijab putih">
+          </button>
+          <figcaption>SMA Yapim — Where some stories began.</figcaption>
+        </figure>
+
+        <div class="prose reveal">
+          <p>Dari SMA Yapim, ampai sekarang yak?</p>
+          <p>Rasanya masih lucu kalau ngingat masa-masa dimana kita masih punya sekolah, kelas, dan lingkungan yang sama. Sekarang kita yah udah punya kehidupan masing-masing.</p>
+          <p>Ada banyak hal tentang dirimu yang mungkin nggak pernah sempat aku sampaikan. Tapi satu hal yang pasti, i'm glad to know you dan menjadi bagian dari beberapa cerita dalam hidupmu.</p>
+          <p>Aku nggak tahu apa diri sadar atau enggak, tapi ada banyak hal kecil tentang dirimu yang buat dirimu itu jadi orang yang fun to be with.</p>
+          <p>Dan hari ini, aku mau merayakan satu hal sederhana: your existance.</p>
+          <p class="pull">Teruslah jadi Fahrika yang kukenal. Dengan segala keunikan, cerita, dan hal-hal kecil yang buat kau jadi dirimu sendiri.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       CHAPTER 02
+       ===================================================== -->
+  <section id="ch2" class="chapter chapter--random" data-label="02 · Our Very Random Conversations">
+    <div class="chapter__inner">
+      <header class="chapter__head reveal">
+        <p class="page-no">02 / 05</p>
+        <h2>Our Very Random Conversations</h2>
+        <p class="sub">Hal-hal kecil yang entah bagaimana jadi cerita.</p>
+      </header>
+
+      <div class="prose prose--wide reveal">
+        <p>Kalau semua percakapan atau telepon kita dikumpulkan, mungkin orang lain bakalan bingung deh.</p>
+        <p>Mulai dari prabowo, mimpi, cookies, gosip, masalah, sampai cerita-cerita yang entah bagaimana bisa berujung ke pembicaraan yang nggak terduga.</p>
+        <p class="pull">Some conversations make no sense, but somehow they make the best memories.</p>
+        <p>Dan sepertinya kita memang punya cukup banyak koleksi percakapan kaya begitu.</p>
+        <p>Mungkin kita memang nggak selalu membicarakan sesuatu yang penting. Tapi bukankah menyenangkan punya seseorang yang bisa diajak membicarakan hal-hal random tanpa harus selalu punya alasan?</p>
+      </div>
+
+      <p class="hand hand--center reveal">Evidence of our very unserious conversations. <span class="comic-note" aria-hidden="true">THWIP!</span></p>
+
+      <!-- Kolase: screenshot WhatsApp asli ditampilkan dalam frame ponsel -->
+      <div class="collage reveal">
+        <figure class="phone phone--a">
+          <button type="button" class="zoom-btn" aria-label="Perbesar screenshot chat pesawat kertas">
+            <img src="assets/chat-paper-plane.jpg" width="720" height="1560" loading="lazy" alt="Screenshot percakapan WhatsApp tentang pesawat kertas">
+          </button>
+        </figure>
+        <figure class="phone phone--b">
+          <button type="button" class="zoom-btn" aria-label="Perbesar screenshot chat ajakan ke Bagan">
+            <img src="assets/chat-bagan.jpg" width="720" height="1560" loading="lazy" alt="Screenshot percakapan WhatsApp tentang ajakan pergi ke Bagan">
+          </button>
+        </figure>
+        <figure class="phone phone--c">
+          <button type="button" class="zoom-btn" aria-label="Perbesar screenshot chat random">
+            <img src="assets/chat-random.jpg" width="720" height="1560" loading="lazy" alt="Screenshot percakapan WhatsApp tentang UMKM, berenang, dan cerita random lainnya">
+          </button>
+        </figure>
+        <figure class="print print--small print--tilt-r">
+          <span class="tape tape--l" aria-hidden="true"></span>
+          <button type="button" class="zoom-btn" aria-label="Perbesar foto cookies Coco">
+            <img src="assets/coco-cookies.jpg" width="900" height="900" loading="lazy" alt="Cookies Coco">
+          </button>
+          <figcaption>A very serious collection of very unserious things.</figcaption>
+        </figure>
+      </div>
+      <p class="tap-hint">Ketuk gambar untuk memperbesar</p>
+    </div>
+    <button type="button" class="spidey spidey--bl" aria-label="Ada sesuatu di sini" data-spidey>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-spider"/></svg>
+    </button>
+  </section>
+
+  <!-- =====================================================
+       CHAPTER 03
+       ===================================================== -->
+  <section id="ch3" class="chapter chapter--distance" data-label="03 · Padang &amp; Pekanbaru">
+    <span class="web web--tr" aria-hidden="true"></span>
+    <div class="chapter__inner">
+      <header class="chapter__head reveal">
+        <p class="page-no">03 / 05</p>
+        <h2>Somewhere Between Padang &amp; Pekanbaru</h2>
+        <p class="sub">Kota berbeda, cerita yang sama.</p>
+      </header>
+
+      <div class="split split--map">
+        <figure class="map-card reveal" aria-label="Peta sederhana Sumatra yang menghubungkan Padang dan Pekanbaru">
+          <div class="map-card__inner">
+            <p class="map-card__title">SUMATRA <span>· a travel page</span></p>
+            <svg class="map" viewBox="0 0 745 776" role="img" aria-label="Peta Sumatra dengan garis putus-putus dari Padang ke Pekanbaru">
+              <defs>
+                <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+                  <line x1="0" y1="0" x2="0" y2="9" stroke="#B69A69" stroke-width="1.1" opacity=".55"/>
+                </pattern>
+              </defs>
+              <g class="map__sea" fill="none" stroke="#24372F" stroke-width="1" opacity=".18">
+                <path d="M40 120 q18 -10 36 0 t36 0"/><path d="M70 640 q18 -10 36 0 t36 0"/><path d="M560 560 q18 -10 36 0 t36 0"/><path d="M590 150 q18 -10 36 0 t36 0"/>
+              </g>
+              <path class="map__land" d="M68.2,49.6 C77.5,45.5 112.6,69.2 136.4,74.4 C160.2,79.6 187.0,67.2 210.8,80.6 C234.6,94.0 255.2,132.3 279.0,155.0 C302.8,177.7 330.7,200.5 353.4,217.0 C376.1,233.5 399.9,241.8 415.4,254.2 C430.9,266.6 433.0,281.1 446.4,291.4 C459.8,301.7 479.5,306.9 496.0,316.2 C512.5,325.5 531.1,330.7 545.6,347.2 C560.1,363.7 571.4,396.8 582.8,415.4 C594.2,434.0 604.5,442.3 613.8,458.8 C623.1,475.3 629.3,495.0 638.6,514.6 C647.9,534.2 657.2,558.0 669.6,576.6 C682.0,595.2 704.7,606.6 713.0,626.2 C721.3,645.8 717.1,672.7 719.2,694.4 C721.3,716.1 731.6,746.1 725.4,756.4 C719.2,766.7 697.5,762.6 682.0,756.4 C666.5,750.2 651.0,733.7 632.4,719.2 C613.8,704.7 590.0,685.1 570.4,669.6 C550.8,654.1 533.2,644.8 514.6,626.2 C496.0,607.6 475.3,577.6 458.8,558.0 C442.3,538.4 428.3,525.5 415.4,508.4 C402.5,491.4 394.7,472.2 381.3,455.7 C367.9,439.2 348.7,428.3 334.8,409.2 C320.8,390.1 306.9,360.6 297.6,341.0 C288.3,321.4 290.4,305.9 279.0,291.4 C267.6,276.9 245.9,268.7 229.4,254.2 C212.9,239.7 197.4,221.1 179.8,204.6 C162.2,188.1 140.5,172.6 124.0,155.0 C107.5,137.4 89.9,116.8 80.6,99.2 C71.3,81.6 58.9,53.7 68.2,49.6 Z" fill="#E8DCC4" stroke="#24372F" stroke-width="2.2" stroke-linejoin="round"/>
+              <path d="M68.2,49.6 C77.5,45.5 112.6,69.2 136.4,74.4 C160.2,79.6 187.0,67.2 210.8,80.6 C234.6,94.0 255.2,132.3 279.0,155.0 C302.8,177.7 330.7,200.5 353.4,217.0 C376.1,233.5 399.9,241.8 415.4,254.2 C430.9,266.6 433.0,281.1 446.4,291.4 C459.8,301.7 479.5,306.9 496.0,316.2 C512.5,325.5 531.1,330.7 545.6,347.2 C560.1,363.7 571.4,396.8 582.8,415.4 C594.2,434.0 604.5,442.3 613.8,458.8 C623.1,475.3 629.3,495.0 638.6,514.6 C647.9,534.2 657.2,558.0 669.6,576.6 C682.0,595.2 704.7,606.6 713.0,626.2 C721.3,645.8 717.1,672.7 719.2,694.4 C721.3,716.1 731.6,746.1 725.4,756.4 C719.2,766.7 697.5,762.6 682.0,756.4 C666.5,750.2 651.0,733.7 632.4,719.2 C613.8,704.7 590.0,685.1 570.4,669.6 C550.8,654.1 533.2,644.8 514.6,626.2 C496.0,607.6 475.3,577.6 458.8,558.0 C442.3,538.4 428.3,525.5 415.4,508.4 C402.5,491.4 394.7,472.2 381.3,455.7 C367.9,439.2 348.7,428.3 334.8,409.2 C320.8,390.1 306.9,360.6 297.6,341.0 C288.3,321.4 290.4,305.9 279.0,291.4 C267.6,276.9 245.9,268.7 229.4,254.2 C212.9,239.7 197.4,221.1 179.8,204.6 C162.2,188.1 140.5,172.6 124.0,155.0 C107.5,137.4 89.9,116.8 80.6,99.2 C71.3,81.6 58.9,53.7 68.2,49.6 Z" fill="url(#hatch)" opacity=".65"/>
+              <path class="route" d="M381.3,455.7 Q437.4,375.8 449.5,363.9" fill="none" stroke="#702F39" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="2 12"/>
+              <g class="pin pin--padang">
+                <circle cx="381.3" cy="455.7" r="15" fill="#24372F" opacity=".12"/>
+                <circle cx="381.3" cy="455.7" r="8" fill="#24372F"/>
+                <circle cx="381.3" cy="455.7" r="3" fill="#F3EBDD"/>
+                <text x="359.3" y="461.7" text-anchor="end" class="map__label">PADANG</text>
+                <text x="359.3" y="485.7" text-anchor="end" class="map__who">— me</text>
+              </g>
+              <g class="pin pin--pekanbaru">
+                <circle cx="449.5" cy="363.9" r="15" fill="#702F39" opacity=".14"/>
+                <circle cx="449.5" cy="363.9" r="8" fill="#702F39"/>
+                <circle cx="449.5" cy="363.9" r="3" fill="#F3EBDD"/>
+                <text x="471.5" y="369.9" class="map__label">PEKANBARU</text>
+                <text x="471.5" y="393.9" class="map__who">— Fahrika</text>
+              </g>
+              <g class="map__compass" transform="translate(80 686)" fill="none" stroke="#24372F" stroke-width="1.4">
+                <circle r="30"/><path d="M0 -38 L7 0 L0 38 L-7 0 Z" fill="#B69A69" fill-opacity=".5"/><path d="M-38 0 L0 -6 L38 0 L0 6 Z"/>
+                <text y="-44" text-anchor="middle" font-size="18" fill="#24372F" stroke="none" font-family="Cormorant Garamond, serif">N</text>
+              </g>
+            </svg>
+            <p class="map-card__note">Two cities. One hometown. Countless memories.</p>
+          </div>
+        </figure>
+
+        <div class="prose reveal">
+          <p>Dulu kita punya tempat yang sama untuk ketemu, sekolah yang sama, dan hari-hari yang mungkin nggak pernah kita pikirkan akan menjadi kenangan.</p>
+          <p>Sekarang, hidup membawa kita ke tempat yang berbeda.</p>
+          <p>Aku di Padang, you di Pekanbaru. Kita punya kesibukan, lingkungan, teman-teman, dan cerita masing-masing.</p>
+          <p>Mungkin kita nggak lagi bisa ketemuan sesering dulu. Nggak lagi berbagi ruang kelas atau melewati hari-hari yang sama.</p>
+          <p>Tapi ya  kuharap jarak nggak membuat kita lupa bahwa pernah ada masa ketika kita tumbuh bersama.</p>
+          <p>Dan semoga, di antara semua hal baru yang sedang kita jalani, masih ada ruang untuk saling bertukar cerita.</p>
+          <p class="pull">Distance changes where we are, not necessarily the stories we share.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       CHAPTER 04
+       ===================================================== -->
+  <section id="ch4" class="chapter chapter--home" data-label="04 · A Little Place Called Cikampak">
+    <div class="chapter__inner">
+      <header class="chapter__head reveal">
+        <p class="page-no">04 / 05</p>
+        <h2>A Little Place Called Cikampak</h2>
+        <p class="sub">Somewhere we can always call home.</p>
+      </header>
+
+      <!-- Kartu pos: screenshot chat rencana pulang kampung -->
+      <figure class="postcard-static reveal">
+        <div class="postcard-static__paper">
+          <div class="postcard-static__shot">
+            <span class="tape tape--l" aria-hidden="true"></span>
+            <button type="button" class="zoom-btn" aria-label="Perbesar screenshot rencana pulang kampung">
+              <img src="assets/chat-cikampak.jpg" width="720" height="1560" loading="lazy" alt="Screenshot percakapan WhatsApp tentang rencana Della pulang ke Cikampak">
+            </button>
+          </div>
+          <div class="postcard-static__side">
+            <svg class="stamp" viewBox="0 0 90 110" role="img" aria-label="Perangko Cikampak">
+              <rect x="3" y="3" width="84" height="104" fill="#FAF4E6"/>
+              <rect x="3" y="3" width="84" height="104" fill="none" stroke="#F3EBDD" stroke-width="6" stroke-dasharray="0 7.2" stroke-linecap="round"/>
+              <rect x="11" y="11" width="68" height="88" fill="none" stroke="#702F39" stroke-width="1.2"/>
+              <text x="45" y="27" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="7" letter-spacing="2" fill="#702F39">POSTA</text>
+              <text x="45" y="68" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="40" font-style="italic" fill="#24372F">20</text>
+              <text x="45" y="90" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="6.5" letter-spacing="1.6" fill="#24372F">CIKAMPAK</text>
+            </svg>
+            <svg class="postmark" viewBox="0 0 120 120" aria-hidden="true">
+              <defs><path id="pmCircle" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs>
+              <circle cx="60" cy="60" r="55" fill="none" stroke="#702F39" stroke-width="1.6"/>
+              <circle cx="60" cy="60" r="33" fill="none" stroke="#702F39" stroke-width="1"/>
+              <text font-family="DM Sans, sans-serif" font-size="9.5" letter-spacing="2.4" fill="#702F39"><textPath href="#pmCircle">CIKAMPAK · A PLACE CALLED HOME ·</textPath></text>
+              <path d="M30 60 H90 M30 66 H90 M30 54 H90" stroke="#702F39" stroke-width="1" opacity=".7"/>
+            </svg>
+            <p class="hand">Cikampak — A Place Called Home.</p>
+          </div>
+        </div>
+      </figure>
+      <p class="tap-hint">Ketuk screenshot untuk memperbesar</p>
+
+      <div class="prose prose--wide reveal">
+        <p>Tempat yang familiar, merindu meski jelek nama dan kenangannya: Cikampak.</p>
+        <p>Sekarang kita memang jalani kehidupan di kota yang beda. Aku di Padang, kau di Pekanbaru. Tapi, ada sesuatu yang menyenangkan ketika tahu bahwa kita masih punya satu kampung halaman yang sama.</p>
+        <p>Baca chatmu yang mau self reward ke cikampak buat aku sadar, ternyata ada hal-hal sederhana yang tetap bisa jadi penghubung di tengah kehidupan kita yang semakin berbeda.</p>
+        <p>Meski aku, kau pindah nanti.</p>
+        <p>Jadi, kapan mau meet wkwk? Well.</p>
+        <p class="pull">See you in Cikampak, hopefully soon!</p>
+      </div>
+      <p class="hand hand--center reveal">Not every journey is about going somewhere new. Sometimes, it's about going back.</p>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       SPECIAL INTERLUDE: TEGAR
+       ===================================================== -->
+  <section id="interlude" class="chapter chapter--interlude" data-label="Somewhere in Our Story, Always">
+    <div class="chapter__inner chapter__inner--narrow">
+      <div class="interlude reveal">
+        <p class="interlude__rule" aria-hidden="true"></p>
+        <h2>Somewhere in Our Story, Always.</h2>
+
+        <!-- Foto opsional: jika assets/tegar-memory.jpg tidak ada, blok ini otomatis disembunyikan -->
+        <figure class="interlude__photo" data-optional-photo hidden>
+          <button type="button" class="zoom-btn" aria-label="Perbesar foto">
+            <img src="assets/tegar-memory.jpg" loading="lazy" alt="Foto kenangan bersama Tegar">
+          </button>
+        </figure>
+
+        <div class="prose prose--center">
+          <p>Di antara semua cerita yang pernah kita punya, ada Tegar yang juga jadi bagian di dalamnya.</p>
+          <p>Ada orang-orang yang kehadirannya meninggalkan jejak yang tidak mudah hilang. Dan walaupun sekarang kita nggak bisa lagi membuat cerita baru with him, kenangan yang pernah ada tetap menjadi bagian dari perjalanan kita.</p>
+          <p>Ada banyak hal yang mungkin masih ingin kita ceritakan, banyak tawa yang masih ingin kita bagikan.</p>
+          <p>Kenang dia not as something sad, tapi sesuatu yang membanggakan</p>
+          <p>Untuk Tegar, terima kasih sudah pernah menjadi bagian dari cerita ini.</p>
+          <p class="pull">You'll always be part of our story.</p>
+        </div>
+        <p class="interlude__close">Always remembered.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       CHAPTER 05
+       ===================================================== -->
+  <section id="ch5" class="chapter chapter--twenty" data-label="05 · Twenty, and Everything Ahead">
+    <span class="web web--tr" aria-hidden="true"></span>
+    <div class="chapter__inner chapter__inner--narrow">
+      <header class="chapter__head chapter__head--center reveal">
+        <p class="page-no">05 / 05</p>
+        <h2>Twenty, and Everything Ahead</h2>
+        <p class="sub">Untuk semua hal baik yang menantimu.</p>
+      </header>
+
+      <article class="birthday-letter" id="birthdayLetter">
+        <div class="birthday-letter__frame">
+          <!-- Foto opsional: disembunyikan otomatis jika assets/della-selfie.jpg tidak ada -->
+          <figure class="print print--small print--tilt-r birthday-letter__photo" data-optional-photo hidden>
+            <span class="tape tape--l" aria-hidden="true"></span>
+            <button type="button" class="zoom-btn" aria-label="Perbesar foto">
+              <img src="assets/della-selfie.jpg" loading="lazy" alt="Foto Della">
+            </button>
+          </figure>
+
+          <div class="prose prose--letter">
+            <p class="letter-reveal"><strong>Selamat ulang tahun yang ke-20, DELLA!</strong></p>
+            <p class="letter-reveal">Sekali lagi, maaf ya aku telat. Tapi semoga doa-doa baik tidak ikut terlambat sampai kepadamu.</p>
+            <p class="letter-reveal">Di usia yang baru ini, aku berdoa semoga dirimu selalu diberikan kesehatan, kebahagiaan, ketenangan, dan banyak kesempatan baik.</p>
+            <p class="letter-reveal">Semoga segala hal yang sedang kau usahakan menemukan jalannya. Semoga hal-hal yang kamu impikan perlahan bisa menjadi nyata, bahkan hal-hal yang belum berani kau ceritakan sama siapa pun.</p>
+            <p class="letter-reveal">Untuk dirimu dan keluargamu juga, semoga selalu diberikan kesehatan, kecukupan, kebahagiaan, serta perlindungan dalam setiap langkah.</p>
+            <p class="letter-reveal">Semoga rumah selalu menjadi tempat yang hangat untuk pulang, dan semoga hidup mempertemukanmu dengan lebih banyak alasan untuk tersenyum.</p>
+            <p class="letter-reveal">Aku juga berharap kau nggak terlalu keras ke dirimu sendiri. Nggak papa kalau sesekali capek, nggak papa kalau perjalananmu nggak selalu berjalan sesuai rencana. Dirimu nggak harus memiliki semuanya sekarang.</p>
+            <p class="letter-reveal">Teruslah mencoba hal-hal baru, mengejar apa yang kamu inginkan, dan jangan takut untuk bermimpi lebih jauh.</p>
+            <p class="letter-reveal">Siapa tahu suatu hari nanti kita benar-benar bisa menginjakkan kaki di New York, melihat tempat-tempat yang selama ini hanya kita lihat dari layar, dan punya cerita baru untuk dibagikan.</p>
+            <p class="letter-reveal">Dan satu hal lagi, aku harap kamu tahu bahwa kamu adalah seseorang yang aku sayangi.</p>
+            <p class="letter-reveal">Terima kasih sudah menjadi bagian dari hidup Eiffel Nailah Suanto. Aku happy kita pernah bertemu di antara sekian banyak orang dan punya cerita yang bisa dikenang sampai sekarang.</p>
+            <p class="letter-reveal">Lup youu, Del. And I genuinely wish you all the beautiful things this world has to offer.</p>
+            <p class="letter-reveal"><em>Happy 20th birthday. Here's to another chapter of you.</em></p>
+          </div>
+
+          <div class="birthday-letter__end letter-reveal">
+            <p class="birthday-letter__big">Twenty looks good on you.</p>
+            <p class="birthday-letter__small">May life be kind to you, always.</p>
+            <p class="signature">With love, from Padang.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       FINAL: POSTCARD FROM NEW YORK
+       ===================================================== -->
+  <section id="postcard" class="chapter chapter--postcard" data-label="A Postcard from New York">
+    <div class="chapter__inner chapter__inner--narrow">
+      <header class="chapter__head chapter__head--center reveal">
+        <p class="eyebrow">A Postcard from New York</p>
+      </header>
+
+      <div class="flip-scene reveal">
+        <button type="button" class="flip" id="postcardFlip" aria-pressed="false" aria-label="Kartu pos dari New York. Ketuk untuk membalik.">
+          <span class="flip__inner">
+            <!-- Depan -->
+            <span class="flip__face flip__front">
+              <img src="assets/ny-skyline.svg" alt="" width="600" height="400" class="flip__img">
+              <span class="flip__grain" aria-hidden="true"></span>
+              <span class="flip__title">NEW YORK, SOMEDAY.</span>
+              <svg class="stamp stamp--front" viewBox="0 0 90 110" aria-hidden="true">
+                <rect x="3" y="3" width="84" height="104" fill="#FAF4E6"/>
+                <rect x="3" y="3" width="84" height="104" fill="none" stroke="#D9CEBB" stroke-width="6" stroke-dasharray="0 7.2" stroke-linecap="round"/>
+                <rect x="11" y="11" width="68" height="88" fill="none" stroke="#24372F" stroke-width="1.2"/>
+                <text x="45" y="27" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="7" letter-spacing="2" fill="#24372F">U.S.A.</text>
+                <text x="45" y="68" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="38" font-style="italic" fill="#702F39">NY</text>
+                <text x="45" y="90" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="6.5" letter-spacing="1.6" fill="#24372F">AIR MAIL</text>
+              </svg>
+              <span class="flip__hint">Ketuk untuk membalik</span>
+            </span>
+            <!-- Belakang -->
+            <span class="flip__face flip__back">
+              <span class="flip__message">
+                <span class="flip__dear">Dear Fahrika,</span>
+                <span>Semoga suatu hari nanti kau bisa melihat sendiri tempat-tempat yang selama ini hanya dirimu impikan.</span>
+                <span>Semoga ada banyak kesempatan untuk menjelajahi dunia, menemukan hal-hal baru, bertemu orang-orang baik, dan mengalami kebahagiaan yang pantas kau dapatkan.</span>
+                <span class="flip__until">Until then, keep dreaming.</span>
+              </span>
+              <span class="flip__divider" aria-hidden="true"></span>
+              <span class="flip__addr" aria-hidden="true">
+                <svg class="stamp stamp--back" viewBox="0 0 90 110">
+                  <rect x="3" y="3" width="84" height="104" fill="#FAF4E6"/>
+                  <rect x="3" y="3" width="84" height="104" fill="none" stroke="#F3EBDD" stroke-width="6" stroke-dasharray="0 7.2" stroke-linecap="round"/>
+                  <rect x="11" y="11" width="68" height="88" fill="none" stroke="#702F39" stroke-width="1.2"/>
+                  <text x="45" y="27" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="7" letter-spacing="2" fill="#702F39">SOMEDAY</text>
+                  <text x="45" y="68" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="40" font-style="italic" fill="#24372F">20</text>
+                  <text x="45" y="90" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="6.5" letter-spacing="1.6" fill="#24372F">NEW YORK</text>
+                </svg>
+                <span class="flip__lines"><i></i><i></i><i></i></span>
+                <span class="flip__to">Fahrika</span>
+              </span>
+            </span>
+          </span>
+        </button>
+      </div>
+
+      <p class="postcard-end reveal">With love, always.</p>
+      <button type="button" class="spidey spidey--br" aria-label="Ada sesuatu di sini" data-spidey>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-spider"/></svg>
+      </button>
+    </div>
+  </section>
+
+</main>
+
+<!-- =====================================================
+     FLOATING UI: music player, back to top, lightbox, toast
+     ===================================================== -->
+<aside class="player is-minimized" id="player" aria-label="Pemutar musik">
+  <button type="button" class="player__disc" id="playerOpen" aria-label="Buka pemutar musik">
+    <span class="player__vinyl" aria-hidden="true"></span>
+  </button>
+
+  <div class="player__panel" id="playerPanel">
+    <div class="player__head">
+      <span class="player__vinyl player__vinyl--sm" aria-hidden="true"></span>
+      <div class="player__meta">
+        <strong class="player__title">Night Changes</strong>
+        <span class="player__artist">One Direction</span>
+      </div>
+      <button type="button" class="player__min" id="playerMin" aria-label="Minimalkan pemutar">&minus;</button>
+    </div>
+
+    <div class="player__controls">
+      <button type="button" class="player__play" id="playerPlay" aria-label="Putar lagu" disabled>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path class="ico-play" d="M8 5v14l11-7z"/><path class="ico-pause" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+      </button>
+      <div class="player__bar">
+        <input type="range" id="playerProgress" min="0" max="100" value="0" step="0.1" aria-label="Posisi lagu" disabled>
+        <div class="player__times"><span id="playerCur">0:00</span><span id="playerDur">0:00</span></div>
+      </div>
+    </div>
+
+    <label class="player__vol" id="playerVolRow" hidden>
+      <span>Vol</span>
+      <input type="range" id="playerVolume" min="0" max="1" step="0.01" value="0.7" aria-label="Volume">
+    </label>
+
+    <!-- Embed Spotify resmi. Pemutar kustom di atas mengendalikannya lewat Spotify iFrame API. -->
+    <div class="player__embed"><div id="spotifyEmbed"></div></div>
+    <p class="player__note" id="playerNote">Memuat Spotify…</p>
+  </div>
+</aside>
+
+<button type="button" class="to-top" id="toTop" aria-label="Kembali ke atas">&uarr;</button>
+
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Gambar diperbesar">
+  <button type="button" class="lightbox__close" id="lightboxClose" aria-label="Tutup">&times;</button>
+  <img src="" alt="" id="lightboxImg">
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
